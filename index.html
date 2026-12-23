@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-20 Laundry Service Web App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navBar">
+                <h1 class="logo">Logo</h1>
+                <ul class="list-items">
+                    <li><a href="" class="list-item">Home</a></li>
+                    <li><a href="" class="list-item">Services</a></li>
+                    <li><a href="" class="list-item">About Us</a></li>
+                    <li><a href="" class="list-item">Contact Us</a></li>
+                </ul>
+                <button type="button" class="username">Username</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-left">
+                        <h1>Revitalize Your Clothes with Expert <span class="laundry-services">Laundry Services!</span></h1>
+                        <p>From premium dry cleaning to swift wash and fold, we deliver care and convenience.
+                            Schedule a pickup and rediscover the freshness of your clothes today!
+                        </p>
+                        <a href="#book"><button type="button" class="book-service"> 🏪Book a service today!</button></a>
+                    </div>
+                    <div class="hero-right">
+                        <img src="./images/Laundry.jpg" alt="Laundry Image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="service-overview">
+        <h1>Our Achievements</h1>
+        <div class="achievements">
+            <h4>15+</h4>
+            <p>Laundry Services</p>
+        </div>
+        <div class="achievements">
+            <h4>240+</h4>
+            <p>Happy Customers</p>
+        </div>
+        <div class="achievements">
+            <h4>2+ Yrs</h4>
+            <p>Experience</p>
+        </div>
+    </section>
+    <section class="booking" id="book">
+        <!-- <div class="container"> -->
+            <div class="booking-services">
+                <div class="booking-left">
+                    <div class="booking-left-top">
+                        <h1>Our Services</h1>
+                        <p>Click On The Add To Cart Button To Add The Services To Your Cart</p>
+                    </div>
+                    <hr>
+                    <div class="services">
+                        <div class="service-item">
+                            <div>👚 <span class="service-name">Dry Cleaning</span> <span class="dot"></span> <span class="service-amount">₹200.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                        <div class="service-item">
+                            <div>🧺 <span class="service-name">Wash & Fold</span> <span class="dot"></span> <span class="service-amount">₹100.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                        <div class="service-item">
+                            <div>👔 <span class="service-name">Ironing</span> <span class="dot"></span> <span class="service-amount">₹30.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                        <div class="service-item">
+                            <div>🫧 <span class="service-name">Stain Removal</span> <span class="dot"></span> <span class="service-amount">₹500.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                        <div class="service-item">
+                            <div>🧽 <span class="service-name">Leather & Suede Cleaning</span> <span class="dot"></span> <span class="service-amount">₹999.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                        <div class="service-item">
+                            <div>👗 <span class="service-name">Wedding Dress Cleaning</span> <span class="dot"></span> <span class="service-amount">₹2800.00</span></div>
+                            <button type="button" class="add-item-button">Add Item ⊕</button>
+                            <button type="button" class="remove-item-button">Remove Item ⊝</button>
+                        </div>
+                    </div>
+                    <hr>
+                    <p class="left-paragraph">ⓘ Add the items to the cart and book now</p>
+                </div>
+                <div class="booking-right">
+                    <div class="booking-right-top">
+                        <h2>Added Items</h2>
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>S.No</th>
+                                    <th>Service Name</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+
+                            </tbody>
+                        </table>
+                        <div class="table-line"></div>
+                        <div class="cart-body">
+                            <h2>ⓘ</h2>
+                            <h4>No Items Added</h4>
+                            <p>Add items to the cart from the services bar</p>
+                        </div>
+                        <div class="cart-footer">
+                            <div class="line"></div>
+                            <div class="cart-amount">
+                                <div>Total Amount</div>
+                                <div class="final-price">₹ <span id="final">0</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-right-bottom">
+                        <h2>Book Now</h2>
+                        <form id="booking-form" action="">
+                            <div class="form-input">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter Name">
+                            </div>
+                            <div class="form-inputs">
+                                <div class="form-input">
+                                    <label for="email">Email ID</label>
+                                    <input type="email" id="email" name="email" placeholder="email@gmail.com">
+                                </div>
+                                <div class="form-input">
+                                    <label for="number">Phone Number</label>
+                                    <input type="tel" id="number" name="tel" placeholder="0000000000">
+                                </div>
+                            </div>
+                            <button type="submit" class="book-now-button">Book Now</button>
+                            <p class="red">ⓘAdd the items to the cart to book</p>
+                            <p class="green">ⓘEmail has been sent successfully</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        <!-- </div> -->
+    </section>
+    <footer>
+        <div class="footer-section">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="card">
+                        <img src="./images/img1.jpg" alt="Laundry Image" height="100rem" width="100rem">
+                        <h3>Premium Services</h3>
+                        <p>Elevate your wardrobe with our meticulous dry cleaning, ensuring garments look and feel as good as new.</p>
+                    </div>                
+                    <div class="card">
+                        <img src="./images/img2.png" alt="Quick Support" height="100rem" width="100rem">
+                        <h3>Quick Support</h3>
+                        <p>We're committed to providing prompt solutions to ensure your experience is smooth and worry-free</p>
+                    </div>                
+                    <div class="card">
+                        <img src="./images/img3.jpg" alt="Hassle Free Delivery" height="100rem" width="100rem">
+                        <h3>Hassle Free Delivery</h3>
+                        <p>Enjoy seamless service with our convenient pickup and delivery options, tailored to your schedule.</p>
+                    </div>                
+                    <div class="card">
+                        <img src="./images/img4.png" alt="Affordable Prices" height="100rem" width="100rem">
+                        <h3>Affordable Prices</h3>
+                        <p>Experience exceptional care without breaking the bank - Our affordable prices make laundry day stress-free.</p>
+                    </div>                
+                </div>
+            </div>
+            <section class="newsletter-subscription">
+                <div class="newsletter-subscription-left">
+                    <h1>Subscribe to our newsletter.</h1>
+                </div>
+                <div class="newsletter-subscription-right">
+                    <form action="" class="form2">
+                        <div class="form2-inputs">
+                            <div class="form2-input">
+                                <label for="name"></label>
+                                <input type="text" id="name" name="name" placeholder="Enter Name">
+                            </div>
+                            <div class="form2-input">
+                                <label for="email"></label>
+                                <input type="email" id="email" name="email" placeholder="Enter Email">
+                            </div>
+                        </div>
+                        <button type="button" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+            </section>
+            <div class="container">
+                <div class="footer-bottom">
+                    <div class="card card2">
+                        <h1>Logo</h1>
+                        <h3>About us</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, commodi?</p>
+                    </div>                
+                    <div class="card card2">
+                        <h3>Important Links</h3>
+                        <ul>
+                            <li>About Us</li>
+                            <li>Contact Us</li>
+                            <li>Privacy Policy</li>
+                            <li>Terms of use</li>
+                            <li>Refund Policy</li>
+                        </ul>
+                    </div>                
+                    <div class="card card2">
+                        <h3>Contact</h3>
+                        <p>mail@site.com</p>
+                        <p>+91 91234 56780</p>
+                    </div>                
+                    <div class="card card2">
+                        <h3>Follow Us</h3>
+                        <ul class="social">
+                            <li><a href="https://instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                        </ul>
+                    </div>                
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
